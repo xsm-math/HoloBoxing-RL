@@ -1,0 +1,207 @@
+{
+  "status": "experimental_failed_per_side_defense_retention",
+  "date": "2026-11-30",
+  "source_main_commit": "5bd5ec1a45bb7e29e75e654cd944b0f9cb540bd5",
+  "official_source_commit": "f52dd81ae935a828b0296f5ee0f833beb7378bf0",
+  "base_sha256": "1c2756e3f2292f1d653d163028b4f98db4c001dcb2900f3b03c5c71042108780",
+  "training_updates": 0,
+  "candidates_sha256": {
+    "G2": "54e5ec1303d48d9c8f501e008c1ca1f5262829f765075807cee61eb0dc3c5cb5",
+    "S2": "9a960d32f0d576bb3ca81d22773e9073189e6969323e707215aa75bf3de62514"
+  },
+  "source_run": "20261130-0821-model4-defense-patch-v2",
+  "publication_checks": [
+    "all published Python parsed",
+    "all published JSON parsed",
+    "candidate SHA matches executed artifact",
+    "all files additions relative to source main"
+  ],
+  "not_rerun": [
+    "CUDA inference",
+    "physical matches",
+    "training"
+  ],
+  "omitted": [
+    "raw matches and replays",
+    "obs captures",
+    "private assets and SMPL",
+    "frozen lower controller weights"
+  ],
+  "files": [
+    {
+      "path": "configs/defense-patch/model4-v1.json",
+      "bytes": 3762,
+      "sha256": "1f5678e0151ee93325524401f39db74a9a2af4b01a83deddc2facbb17c783a36"
+    },
+    {
+      "path": "configs/defense-patch/model4-v2.json",
+      "bytes": 3553,
+      "sha256": "a15f775a3e8c24da83c656920f1d8a1304e3832de8ed2f89ba69506a58ac034d"
+    },
+    {
+      "path": "docs/defense-patch-sharing.md",
+      "bytes": 8764,
+      "sha256": "b743ac4881f65487fdc01a49560e2f45c506c0461751033ed5ef35f2005608df"
+    },
+    {
+      "path": "docs/defense-patch-v1-design.md",
+      "bytes": 17277,
+      "sha256": "f6695109423dccefb1f8510659f8fabe33b3be1b2b08abddf623bcad4d178e1a"
+    },
+    {
+      "path": "docs/defense-patch-v2-design.md",
+      "bytes": 15569,
+      "sha256": "86ea074691c4d33016e2c5f24c7375a99914804fda5642934895e214215913f6"
+    },
+    {
+      "path": "docs/defense-patch-v2-research.md",
+      "bytes": 11191,
+      "sha256": "02c38bfe0be39bf4895f8eb5a971b1a079fcfe25ee49857e3afbf174b7e4075f"
+    },
+    {
+      "path": "docs/handoffs/20261129-2040-model4-defense-patch-v1.md",
+      "bytes": 4750,
+      "sha256": "04650bd8c5105598938f0451270be6da41a9daf0ad743d5324f4b54af4de0a52"
+    },
+    {
+      "path": "docs/handoffs/20261130-0013-model4-defense-patch-v1-development.md",
+      "bytes": 11579,
+      "sha256": "286a3a7ed5c48a2f92d176e1ea1e1a1a946a1f0b6ddf0f5cfbb3c9ae1670958f"
+    },
+    {
+      "path": "docs/handoffs/20261130-0816-model4-defense-patch-v2-design.md",
+      "bytes": 6010,
+      "sha256": "fe45225d8eb27b75752ee27607fdeab74c426834c25d2311b2d9adf8df16e958"
+    },
+    {
+      "path": "docs/handoffs/20261130-0816-pre-v2-latest-entry.md",
+      "bytes": 1319,
+      "sha256": "7589feee965e417ac4aace5a6f343a16a6573fc40dc6022bfc14ba4360112086"
+    },
+    {
+      "path": "docs/handoffs/20261130-0920-model4-defense-patch-v2-development.md",
+      "bytes": 7350,
+      "sha256": "e64fc8bc17ba7e5b73cbeb6e69c5fa202940981a30785f35025bc1b66ed61816"
+    },
+    {
+      "path": "docs/handoffs/20261130-0925-model4-defense-patch-v2-review.md",
+      "bytes": 8322,
+      "sha256": "750d7eebed0787eedb7482719ba5726042fd7ac086a865d35f5021652060fd53"
+    },
+    {
+      "path": "docs/双AI分工与实验交接.md",
+      "bytes": 5769,
+      "sha256": "d7341e5f05c44d3eb15d7aba758fb4e57dc4c438b5c93fca198d7d4a09876312"
+    },
+    {
+      "path": "models/experimental-defense-patch-v2/G2.onnx",
+      "bytes": 367465,
+      "sha256": "54e5ec1303d48d9c8f501e008c1ca1f5262829f765075807cee61eb0dc3c5cb5"
+    },
+    {
+      "path": "models/experimental-defense-patch-v2/README.md",
+      "bytes": 655,
+      "sha256": "b35b7aa0b84a6fb06e5c6af088048a22c3a422d1cb8cb971b6b5f37f06c230c2"
+    },
+    {
+      "path": "models/experimental-defense-patch-v2/S2.onnx",
+      "bytes": 341428,
+      "sha256": "9a960d32f0d576bb3ca81d22773e9073189e6969323e707215aa75bf3de62514"
+    },
+    {
+      "path": "results/defense-patch-v2/audit.json",
+      "bytes": 24020,
+      "sha256": "911e68a2f5a0eb08339d96be47aac45b15a900c571118083b5ce8c32da78d40f"
+    },
+    {
+      "path": "scripts/defense_patch/__init__.py",
+      "bytes": 50,
+      "sha256": "2d32cbdc69343abced37d53d98c70d4201a22957f7a938399f255dabb1aec1cf"
+    },
+    {
+      "path": "scripts/defense_patch/audit.py",
+      "bytes": 11859,
+      "sha256": "6cde94204d1cbee742442e511e1b0c06b073aaa4c15b09be00a4d259700ba427"
+    },
+    {
+      "path": "scripts/defense_patch/audit_v2.py",
+      "bytes": 5026,
+      "sha256": "ed88514ff0c4f8a572f3e6b5fed4935880d0125457b374c5dcc447635d51ede1"
+    },
+    {
+      "path": "scripts/defense_patch/build.py",
+      "bytes": 5687,
+      "sha256": "8dbfcaec59feb2181a19de9129514a901b3b475aefba2f048a26412be2fb8985"
+    },
+    {
+      "path": "scripts/defense_patch/build_v2.py",
+      "bytes": 5140,
+      "sha256": "314fa386b863d9be07e5dbbf3f9f77769ce9cad02777d598a29ba8db842df9f9"
+    },
+    {
+      "path": "scripts/defense_patch/check.py",
+      "bytes": 7739,
+      "sha256": "f040b9dfb781b538cea063065ae9ca61d112ddafa71d8b9a4b067014d67a2773"
+    },
+    {
+      "path": "scripts/defense_patch/check_v2.py",
+      "bytes": 12951,
+      "sha256": "f47614fc529a54b205898b79959bcb7525d470b4ad5d120dbb1b3b0def5bb802"
+    },
+    {
+      "path": "scripts/defense_patch/diagnose_v2.py",
+      "bytes": 3735,
+      "sha256": "e6411f3a34b80ead3613c8b12449fe7a6cf5765f9ec8e0147756a6f2a4a8e7f8"
+    },
+    {
+      "path": "scripts/defense_patch/features.py",
+      "bytes": 8914,
+      "sha256": "5825c3b5148044ac44a82273a51020f2b312b6b0dbcab8f4b860aa805b0847cf"
+    },
+    {
+      "path": "scripts/defense_patch/features_v2.py",
+      "bytes": 3206,
+      "sha256": "ebd49c3225e148c535fe682061c07a793cb14df91d0344a1418d63a17e1c5c82"
+    },
+    {
+      "path": "scripts/defense_patch/patch.py",
+      "bytes": 6606,
+      "sha256": "dd9d4d9823492feea0f5720f44c506251afbe1a2b940a824d3898b0eb0287afb"
+    },
+    {
+      "path": "scripts/defense_patch/patch_v2.py",
+      "bytes": 6655,
+      "sha256": "d76f64de482177ddeb21a8d90b2e84ab35b357029961f884a22dfc403437d0ea"
+    },
+    {
+      "path": "scripts/defense_patch/record_eval.py",
+      "bytes": 4141,
+      "sha256": "f70e333e483c44d0bdccafa99ef849c04894187e28d4bea9098336b67336ce56"
+    },
+    {
+      "path": "scripts/defense_patch/run_record_match.ps1",
+      "bytes": 4574,
+      "sha256": "6ab3cd34dae02b18be3a63b64202b0203ee5ae245c209e11392014ea3d1f5487"
+    },
+    {
+      "path": "scripts/reengagement/build_policies.py",
+      "bytes": 7262,
+      "sha256": "923aee2b4d14c45fc64310f370cbaf3bec8e4dc244cc29806b2d087a87e34c9e"
+    },
+    {
+      "path": "scripts/reengagement/eval_with_cache.py",
+      "bytes": 2317,
+      "sha256": "fe569020ebc023214cac09dab10caac4a49a4f60b1c9118d51d7b4eb3920178b"
+    },
+    {
+      "path": "scripts/reengagement/gpu_preflight.py",
+      "bytes": 1387,
+      "sha256": "f3582df7bf23af7cc170632ea03125614f92486c84890f1db69b425bf0e9b2f3"
+    },
+    {
+      "path": "scripts/reengagement/run_match.ps1",
+      "bytes": 4572,
+      "sha256": "8c09119b03e2a33a3a77f6b322d840b6f2d2e6d5fc1d69f8f77b24eb41c5178d"
+    }
+  ]
+}
