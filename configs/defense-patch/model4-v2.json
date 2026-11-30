@@ -1,0 +1,83 @@
+{
+  "experiment_id": "model4-defense-patch-v2",
+  "status": "design_frozen_implementation_pending",
+  "method": "stateless_rule_ablation_no_learning",
+  "training_updates": 0,
+  "base_path": "models/model4/model4.onnx",
+  "base_sha256": "1c2756e3f2292f1d653d163028b4f98db4c001dcb2900f3b03c5c71042108780",
+  "source_commit_recorded": "5bd5ec1a45bb7e29e75e654cd944b0f9cb540bd5",
+  "opponent": "same frozen base file",
+  "contract": {
+    "input": "obs", "input_shape": [1,1097],
+    "output": "target_pose", "output_shape": [1,225],
+    "dtype": "float32", "pose_shape": [1,5,5,9],
+    "point_order": ["pelvis","left_wrist","right_wrist","left_ankle","right_ankle"],
+    "future_seconds": [0.02,0.04,0.06,0.08,0.10],
+    "external_state": false, "base_internal_nodes": false
+  },
+  "common": {
+    "epsilon": 0.000001,
+    "control_dt_s": 0.02,
+    "front_cosine_rise": [0.5,0.8660254],
+    "settling_seconds": [0.2,0.4],
+    "distance_rise_m": [0.20,0.35],
+    "distance_fall_m": [0.95,1.15],
+    "threat_centers_P_m": [[0.08,0,0.25],[0.04,0,0.45]],
+    "threat_radii_m": [0.18,0.14],
+    "threat_margin_m": 0.18,
+    "threat_transition_m": 0.15,
+    "axes_norm_error_max": 0.001,
+    "axes_dot_error_max": 0.001
+  },
+  "G2": {
+    "guard_anchor_body_m": [0.18,0.16,0.30],
+    "current_retraction_speed_rise_m_s": [0.05,0.20],
+    "planned_retraction_speed_rise_m_s": [0.02,0.10],
+    "return_alignment_cosine_rise": [0.5,0.8660254],
+    "selection_difference_rise": [0.05,0.20],
+    "wrist_offset_limit_m_at_100ms": 0.015,
+    "protect_if_any_planned_forward_speed_ge_m_s": 0.0,
+    "enabled_dofs": "one recovering wrist position; orientations, pelvis, other wrist and ankles unchanged"
+  },
+  "S2": {
+    "lateral_moment_softness_m": 0.10,
+    "pelvis_offset_limit_m_at_100ms": 0.008,
+    "max_point_to_pelvis_length_increase_m": 0.004,
+    "upright_z_cosine_rise": [0.85,0.95],
+    "enabled_dofs": "pelvis position only, horizontal in H; wrist/ankle positions and all orientations unchanged"
+  },
+  "variants": ["I0","G2","S2"],
+  "combination_enabled": false,
+  "evaluation": {
+    "image": "horizonrobotics/holomotion@sha256:39015e221bdca855897ba77c5ddea28b76b91f538117cbc892ad9575aa3dcd51",
+    "duration_s": 60,
+    "colors": ["red","blue"],
+    "initial_state": "official standard, same fingerprints as v1 baseline or freshly paired baseline",
+    "candidate_match_order": ["G2-red","G2-blue","S2-red","S2-blue"],
+    "candidate_matches_max": 4,
+    "baseline_collection_matches_max": 2,
+    "G1_diagnostic_matches_max": 2,
+    "full_matches_max": 8,
+    "failed_infrastructure_retry_max": 1,
+    "wall_budget_minutes_including_retries": 60,
+    "per_match_wall_timeout_minutes": 12,
+    "parameter_search": false,
+    "reserved_matches_this_batch": 0,
+    "promotion_to_official_model": false,
+    "own_HIT_tolerance": 0,
+    "conceded_tolerance": 0,
+    "no_extra_falls_or_KO_suffered": true,
+    "output_repairs_max": 0,
+    "report_improvement_only_if_conceded_reduced": true,
+    "task_success_requires_wins_both_sides": true
+  },
+  "numerical_checks": {
+    "numpy_torch_onnx_max_abs_error": 0.00001,
+    "offset_limit_slack_m": 0.000001,
+    "identity_requires_bit_exact": true,
+    "real_trajectory_activation_fraction_for_coverage": 0.01,
+    "real_trajectory_activation_threshold_m": 0.000001,
+    "activation_coverage_is_not_a_performance_metric": true
+  },
+  "note": "All new thresholds are unvalidated engineering hypotheses. This file freezes a small diagnostic experiment, not a proven defense policy. Never silently retune it."
+}

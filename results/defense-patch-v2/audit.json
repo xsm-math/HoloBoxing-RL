@@ -1,0 +1,964 @@
+{
+  "run": "/mnt/f/codex/bbox/outputs/defense-patch/model4-v2/20261130-0821-model4-defense-patch-v2",
+  "baseline": {
+    "path": "/mnt/f/codex/bbox/outputs/defense-patch/model4-v1/20261129-2327-model4-defense-patch-v1/matches/BvsB",
+    "colors": {
+      "red": {
+        "color": "red",
+        "candidate_side": "red",
+        "score_candidate": 3,
+        "score_opponent": 6,
+        "winner": 1,
+        "candidate_hits": {
+          "n": 3,
+          "first": 2.385,
+          "max_gap": 41.510000000000005,
+          "head": 1,
+          "torso": 2,
+          "impulse_med": 5.351385650634766,
+          "peak_med": 159.08876037597656,
+          "segments": [
+            0,
+            2,
+            1,
+            0
+          ]
+        },
+        "opponent_hits": {
+          "n": 6,
+          "first": 5.04,
+          "max_gap": 30.865000000000002,
+          "head": 1,
+          "torso": 5,
+          "impulse_med": 5.218258461952209,
+          "peak_med": 152.38823699951172,
+          "segments": [
+            0,
+            0,
+            2,
+            4
+          ]
+        },
+        "fall_count": [
+          0,
+          0
+        ],
+        "ko_count": [
+          0,
+          0
+        ],
+        "end_reason": "TIME",
+        "facing_at_their_hits_med": 1.9375440619301032,
+        "facing_at_our_hits_med": 22.24867656973536,
+        "their_contact_samples": 2416,
+        "their_valid_contacts": 6,
+        "our_contact_samples": 2371,
+        "our_valid_contacts": 3,
+        "distance_bands": [
+          {
+            "band_m": [
+              0.0,
+              0.5
+            ],
+            "dwell_s": 0.0,
+            "hits_for": 0,
+            "hits_against": 0
+          },
+          {
+            "band_m": [
+              0.5,
+              0.65
+            ],
+            "dwell_s": 0.0,
+            "hits_for": 0,
+            "hits_against": 0
+          },
+          {
+            "band_m": [
+              0.65,
+              0.75
+            ],
+            "dwell_s": 0.24,
+            "hits_for": 0,
+            "hits_against": 0
+          },
+          {
+            "band_m": [
+              0.75,
+              1.0
+            ],
+            "dwell_s": 58.3,
+            "hits_for": 3,
+            "hits_against": 6
+          },
+          {
+            "band_m": [
+              1.0,
+              99.0
+            ],
+            "dwell_s": 1.46,
+            "hits_for": 0,
+            "hits_against": 0
+          }
+        ],
+        "competitor_sanitization_total": [
+          0,
+          0
+        ],
+        "metadata_sha": {
+          "policy_sha256": [
+            "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86",
+            "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86"
+          ],
+          "upper_policy_sha256": [
+            "1c2756e3f2292f1d653d163028b4f98db4c001dcb2900f3b03c5c71042108780",
+            "1c2756e3f2292f1d653d163028b4f98db4c001dcb2900f3b03c5c71042108780"
+          ],
+          "lower_controller_model_sha256": "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86"
+        },
+        "cuda": {
+          "lower": [
+            true,
+            true
+          ],
+          "upper": [
+            true,
+            true
+          ]
+        }
+      },
+      "blue": {
+        "color": "blue",
+        "candidate_side": "blue",
+        "score_candidate": 6,
+        "score_opponent": 3,
+        "winner": 1,
+        "candidate_hits": {
+          "n": 6,
+          "first": 5.04,
+          "max_gap": 30.865000000000002,
+          "head": 1,
+          "torso": 5,
+          "impulse_med": 5.218258461952209,
+          "peak_med": 152.38823699951172,
+          "segments": [
+            0,
+            0,
+            2,
+            4
+          ]
+        },
+        "opponent_hits": {
+          "n": 3,
+          "first": 2.385,
+          "max_gap": 41.510000000000005,
+          "head": 1,
+          "torso": 2,
+          "impulse_med": 5.351385650634766,
+          "peak_med": 159.08876037597656,
+          "segments": [
+            0,
+            2,
+            1,
+            0
+          ]
+        },
+        "fall_count": [
+          0,
+          0
+        ],
+        "ko_count": [
+          0,
+          0
+        ],
+        "end_reason": "TIME",
+        "facing_at_their_hits_med": 22.24867656973536,
+        "facing_at_our_hits_med": 1.9375440619301032,
+        "their_contact_samples": 2371,
+        "their_valid_contacts": 3,
+        "our_contact_samples": 2416,
+        "our_valid_contacts": 6,
+        "distance_bands": [
+          {
+            "band_m": [
+              0.0,
+              0.5
+            ],
+            "dwell_s": 0.0,
+            "hits_for": 0,
+            "hits_against": 0
+          },
+          {
+            "band_m": [
+              0.5,
+              0.65
+            ],
+            "dwell_s": 0.0,
+            "hits_for": 0,
+            "hits_against": 0
+          },
+          {
+            "band_m": [
+              0.65,
+              0.75
+            ],
+            "dwell_s": 0.24,
+            "hits_for": 0,
+            "hits_against": 0
+          },
+          {
+            "band_m": [
+              0.75,
+              1.0
+            ],
+            "dwell_s": 58.3,
+            "hits_for": 6,
+            "hits_against": 3
+          },
+          {
+            "band_m": [
+              1.0,
+              99.0
+            ],
+            "dwell_s": 1.46,
+            "hits_for": 0,
+            "hits_against": 0
+          }
+        ],
+        "competitor_sanitization_total": [
+          0,
+          0
+        ],
+        "metadata_sha": {
+          "policy_sha256": [
+            "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86",
+            "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86"
+          ],
+          "upper_policy_sha256": [
+            "1c2756e3f2292f1d653d163028b4f98db4c001dcb2900f3b03c5c71042108780",
+            "1c2756e3f2292f1d653d163028b4f98db4c001dcb2900f3b03c5c71042108780"
+          ],
+          "lower_controller_model_sha256": "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86"
+        },
+        "cuda": {
+          "lower": [
+            true,
+            true
+          ],
+          "upper": [
+            true,
+            true
+          ]
+        }
+      }
+    }
+  },
+  "candidates": {
+    "G2": {
+      "status": "COMPLETE",
+      "candidate_sha256": "54e5ec1303d48d9c8f501e008c1ca1f5262829f765075807cee61eb0dc3c5cb5",
+      "colors": {
+        "red": {
+          "color": "red",
+          "candidate_side": "red",
+          "score_candidate": 7,
+          "score_opponent": 4,
+          "winner": 0,
+          "candidate_hits": {
+            "n": 7,
+            "first": 2.385,
+            "max_gap": 33.65,
+            "head": 3,
+            "torso": 4,
+            "impulse_med": 5.155383377075196,
+            "peak_med": 146.4877471923828,
+            "segments": [
+              0,
+              2,
+              2,
+              3
+            ]
+          },
+          "opponent_hits": {
+            "n": 4,
+            "first": 16.5,
+            "max_gap": 24.415,
+            "head": 1,
+            "torso": 3,
+            "impulse_med": 5.160150184631348,
+            "peak_med": 108.61754989624023,
+            "segments": [
+              0,
+              0,
+              1,
+              3
+            ]
+          },
+          "fall_count": [
+            0,
+            0
+          ],
+          "ko_count": [
+            0,
+            0
+          ],
+          "end_reason": "TIME",
+          "facing_at_their_hits_med": 6.0778630721828115,
+          "facing_at_our_hits_med": 4.264800669491741,
+          "their_contact_samples": 2310,
+          "their_valid_contacts": 4,
+          "our_contact_samples": 2349,
+          "our_valid_contacts": 7,
+          "distance_bands": [
+            {
+              "band_m": [
+                0.0,
+                0.5
+              ],
+              "dwell_s": 0.0,
+              "hits_for": 0,
+              "hits_against": 0
+            },
+            {
+              "band_m": [
+                0.5,
+                0.65
+              ],
+              "dwell_s": 0.0,
+              "hits_for": 0,
+              "hits_against": 0
+            },
+            {
+              "band_m": [
+                0.65,
+                0.75
+              ],
+              "dwell_s": 0.18,
+              "hits_for": 0,
+              "hits_against": 0
+            },
+            {
+              "band_m": [
+                0.75,
+                1.0
+              ],
+              "dwell_s": 58.46,
+              "hits_for": 7,
+              "hits_against": 4
+            },
+            {
+              "band_m": [
+                1.0,
+                99.0
+              ],
+              "dwell_s": 1.36,
+              "hits_for": 0,
+              "hits_against": 0
+            }
+          ],
+          "competitor_sanitization_total": [
+            0,
+            0
+          ],
+          "metadata_sha": {
+            "policy_sha256": [
+              "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86",
+              "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86"
+            ],
+            "upper_policy_sha256": [
+              "54e5ec1303d48d9c8f501e008c1ca1f5262829f765075807cee61eb0dc3c5cb5",
+              "1c2756e3f2292f1d653d163028b4f98db4c001dcb2900f3b03c5c71042108780"
+            ],
+            "lower_controller_model_sha256": "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86"
+          },
+          "cuda": {
+            "lower": [
+              true,
+              true
+            ],
+            "upper": [
+              true,
+              true
+            ]
+          }
+        },
+        "blue": {
+          "color": "blue",
+          "candidate_side": "blue",
+          "score_candidate": 6,
+          "score_opponent": 5,
+          "winner": 1,
+          "candidate_hits": {
+            "n": 6,
+            "first": 7.275,
+            "max_gap": 20.229999999999997,
+            "head": 1,
+            "torso": 5,
+            "impulse_med": 5.145493354797363,
+            "peak_med": 109.6037826538086,
+            "segments": [
+              0,
+              0,
+              4,
+              2
+            ]
+          },
+          "opponent_hits": {
+            "n": 5,
+            "first": 2.385,
+            "max_gap": 26.315,
+            "head": 1,
+            "torso": 4,
+            "impulse_med": 5.125646591186523,
+            "peak_med": 159.65902709960938,
+            "segments": [
+              0,
+              2,
+              1,
+              2
+            ]
+          },
+          "fall_count": [
+            0,
+            0
+          ],
+          "ko_count": [
+            0,
+            0
+          ],
+          "end_reason": "TIME",
+          "facing_at_their_hits_med": 4.7925067113398665,
+          "facing_at_our_hits_med": 5.317773133411972,
+          "their_contact_samples": 2346,
+          "their_valid_contacts": 5,
+          "our_contact_samples": 2303,
+          "our_valid_contacts": 6,
+          "distance_bands": [
+            {
+              "band_m": [
+                0.0,
+                0.5
+              ],
+              "dwell_s": 0.0,
+              "hits_for": 0,
+              "hits_against": 0
+            },
+            {
+              "band_m": [
+                0.5,
+                0.65
+              ],
+              "dwell_s": 0.0,
+              "hits_for": 0,
+              "hits_against": 0
+            },
+            {
+              "band_m": [
+                0.65,
+                0.75
+              ],
+              "dwell_s": 0.3,
+              "hits_for": 0,
+              "hits_against": 0
+            },
+            {
+              "band_m": [
+                0.75,
+                1.0
+              ],
+              "dwell_s": 58.34,
+              "hits_for": 6,
+              "hits_against": 5
+            },
+            {
+              "band_m": [
+                1.0,
+                99.0
+              ],
+              "dwell_s": 1.36,
+              "hits_for": 0,
+              "hits_against": 0
+            }
+          ],
+          "competitor_sanitization_total": [
+            0,
+            0
+          ],
+          "metadata_sha": {
+            "policy_sha256": [
+              "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86",
+              "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86"
+            ],
+            "upper_policy_sha256": [
+              "1c2756e3f2292f1d653d163028b4f98db4c001dcb2900f3b03c5c71042108780",
+              "54e5ec1303d48d9c8f501e008c1ca1f5262829f765075807cee61eb0dc3c5cb5"
+            ],
+            "lower_controller_model_sha256": "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86"
+          },
+          "cuda": {
+            "lower": [
+              true,
+              true
+            ],
+            "upper": [
+              true,
+              true
+            ]
+          }
+        }
+      }
+    },
+    "S2": {
+      "status": "COMPLETE",
+      "candidate_sha256": "9a960d32f0d576bb3ca81d22773e9073189e6969323e707215aa75bf3de62514",
+      "colors": {
+        "red": {
+          "color": "red",
+          "candidate_side": "red",
+          "score_candidate": 6,
+          "score_opponent": 2,
+          "winner": 0,
+          "candidate_hits": {
+            "n": 6,
+            "first": 2.38,
+            "max_gap": 20.485000000000007,
+            "head": 1,
+            "torso": 5,
+            "impulse_med": 5.460345001220703,
+            "peak_med": 155.94855499267578,
+            "segments": [
+              0,
+              2,
+              2,
+              2
+            ]
+          },
+          "opponent_hits": {
+            "n": 2,
+            "first": 5.045000000000001,
+            "max_gap": 43.455,
+            "head": 0,
+            "torso": 2,
+            "impulse_med": 5.245607101917267,
+            "peak_med": 98.5611343383789,
+            "segments": [
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          "fall_count": [
+            0,
+            0
+          ],
+          "ko_count": [
+            0,
+            0
+          ],
+          "end_reason": "TIME",
+          "facing_at_their_hits_med": 1.5941981181392286,
+          "facing_at_our_hits_med": 5.478913594634486,
+          "their_contact_samples": 2361,
+          "their_valid_contacts": 2,
+          "our_contact_samples": 2392,
+          "our_valid_contacts": 6,
+          "distance_bands": [
+            {
+              "band_m": [
+                0.0,
+                0.5
+              ],
+              "dwell_s": 0.0,
+              "hits_for": 0,
+              "hits_against": 0
+            },
+            {
+              "band_m": [
+                0.5,
+                0.65
+              ],
+              "dwell_s": 0.0,
+              "hits_for": 0,
+              "hits_against": 0
+            },
+            {
+              "band_m": [
+                0.65,
+                0.75
+              ],
+              "dwell_s": 0.26,
+              "hits_for": 0,
+              "hits_against": 0
+            },
+            {
+              "band_m": [
+                0.75,
+                1.0
+              ],
+              "dwell_s": 58.38,
+              "hits_for": 6,
+              "hits_against": 2
+            },
+            {
+              "band_m": [
+                1.0,
+                99.0
+              ],
+              "dwell_s": 1.36,
+              "hits_for": 0,
+              "hits_against": 0
+            }
+          ],
+          "competitor_sanitization_total": [
+            0,
+            0
+          ],
+          "metadata_sha": {
+            "policy_sha256": [
+              "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86",
+              "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86"
+            ],
+            "upper_policy_sha256": [
+              "9a960d32f0d576bb3ca81d22773e9073189e6969323e707215aa75bf3de62514",
+              "1c2756e3f2292f1d653d163028b4f98db4c001dcb2900f3b03c5c71042108780"
+            ],
+            "lower_controller_model_sha256": "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86"
+          },
+          "cuda": {
+            "lower": [
+              true,
+              true
+            ],
+            "upper": [
+              true,
+              true
+            ]
+          }
+        },
+        "blue": {
+          "color": "blue",
+          "candidate_side": "blue",
+          "score_candidate": 6,
+          "score_opponent": 5,
+          "winner": 1,
+          "candidate_hits": {
+            "n": 6,
+            "first": 20.689999999999998,
+            "max_gap": 20.689999999999998,
+            "head": 0,
+            "torso": 6,
+            "impulse_med": 5.319597294330597,
+            "peak_med": 100.22085571289062,
+            "segments": [
+              0,
+              0,
+              1,
+              5
+            ]
+          },
+          "opponent_hits": {
+            "n": 5,
+            "first": 2.385,
+            "max_gap": 20.145,
+            "head": 1,
+            "torso": 4,
+            "impulse_med": 5.136952590942383,
+            "peak_med": 163.43246459960938,
+            "segments": [
+              0,
+              2,
+              1,
+              2
+            ]
+          },
+          "fall_count": [
+            0,
+            0
+          ],
+          "ko_count": [
+            0,
+            0
+          ],
+          "end_reason": "TIME",
+          "facing_at_their_hits_med": 6.339158264546413,
+          "facing_at_our_hits_med": 2.551926943572006,
+          "their_contact_samples": 2420,
+          "their_valid_contacts": 5,
+          "our_contact_samples": 2390,
+          "our_valid_contacts": 6,
+          "distance_bands": [
+            {
+              "band_m": [
+                0.0,
+                0.5
+              ],
+              "dwell_s": 0.0,
+              "hits_for": 0,
+              "hits_against": 0
+            },
+            {
+              "band_m": [
+                0.5,
+                0.65
+              ],
+              "dwell_s": 0.0,
+              "hits_for": 0,
+              "hits_against": 0
+            },
+            {
+              "band_m": [
+                0.65,
+                0.75
+              ],
+              "dwell_s": 0.2,
+              "hits_for": 0,
+              "hits_against": 0
+            },
+            {
+              "band_m": [
+                0.75,
+                1.0
+              ],
+              "dwell_s": 58.44,
+              "hits_for": 6,
+              "hits_against": 5
+            },
+            {
+              "band_m": [
+                1.0,
+                99.0
+              ],
+              "dwell_s": 1.36,
+              "hits_for": 0,
+              "hits_against": 0
+            }
+          ],
+          "competitor_sanitization_total": [
+            0,
+            0
+          ],
+          "metadata_sha": {
+            "policy_sha256": [
+              "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86",
+              "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86"
+            ],
+            "upper_policy_sha256": [
+              "1c2756e3f2292f1d653d163028b4f98db4c001dcb2900f3b03c5c71042108780",
+              "9a960d32f0d576bb3ca81d22773e9073189e6969323e707215aa75bf3de62514"
+            ],
+            "lower_controller_model_sha256": "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86"
+          },
+          "cuda": {
+            "lower": [
+              true,
+              true
+            ],
+            "upper": [
+              true,
+              true
+            ]
+          }
+        }
+      }
+    }
+  },
+  "verdicts": {
+    "G2": {
+      "status": "FAIL",
+      "retention_pass": false,
+      "wins_both_colors": true,
+      "defense_improvement": true,
+      "other_side_not_increased": false,
+      "zero_conceded_preserved": true,
+      "rows": [
+        {
+          "color": "red",
+          "baseline": {
+            "score": [
+              3,
+              6
+            ],
+            "hits": [
+              3,
+              6
+            ]
+          },
+          "candidate": {
+            "score": [
+              7,
+              4
+            ],
+            "hits": [
+              7,
+              4
+            ]
+          },
+          "criteria": {
+            "own_hits_not_decrease": true,
+            "conceded_not_increase": true,
+            "base_win_not_turned_loss": true,
+            "no_extra_falls": true,
+            "no_extra_ko": true,
+            "no_output_repairs": true
+          },
+          "candidate_segments": [
+            0,
+            2,
+            2,
+            3
+          ],
+          "opponent_segments": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "candidate_max_gap": 33.65
+        },
+        {
+          "color": "blue",
+          "baseline": {
+            "score": [
+              6,
+              3
+            ],
+            "hits": [
+              6,
+              3
+            ]
+          },
+          "candidate": {
+            "score": [
+              6,
+              5
+            ],
+            "hits": [
+              6,
+              5
+            ]
+          },
+          "criteria": {
+            "own_hits_not_decrease": true,
+            "conceded_not_increase": false,
+            "base_win_not_turned_loss": true,
+            "no_extra_falls": true,
+            "no_extra_ko": true,
+            "no_output_repairs": true
+          },
+          "candidate_segments": [
+            0,
+            0,
+            4,
+            2
+          ],
+          "opponent_segments": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "candidate_max_gap": 20.229999999999997
+        }
+      ]
+    },
+    "S2": {
+      "status": "FAIL",
+      "retention_pass": false,
+      "wins_both_colors": true,
+      "defense_improvement": true,
+      "other_side_not_increased": false,
+      "zero_conceded_preserved": true,
+      "rows": [
+        {
+          "color": "red",
+          "baseline": {
+            "score": [
+              3,
+              6
+            ],
+            "hits": [
+              3,
+              6
+            ]
+          },
+          "candidate": {
+            "score": [
+              6,
+              2
+            ],
+            "hits": [
+              6,
+              2
+            ]
+          },
+          "criteria": {
+            "own_hits_not_decrease": true,
+            "conceded_not_increase": true,
+            "base_win_not_turned_loss": true,
+            "no_extra_falls": true,
+            "no_extra_ko": true,
+            "no_output_repairs": true
+          },
+          "candidate_segments": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "opponent_segments": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "candidate_max_gap": 20.485000000000007
+        },
+        {
+          "color": "blue",
+          "baseline": {
+            "score": [
+              6,
+              3
+            ],
+            "hits": [
+              6,
+              3
+            ]
+          },
+          "candidate": {
+            "score": [
+              6,
+              5
+            ],
+            "hits": [
+              6,
+              5
+            ]
+          },
+          "criteria": {
+            "own_hits_not_decrease": true,
+            "conceded_not_increase": false,
+            "base_win_not_turned_loss": true,
+            "no_extra_falls": true,
+            "no_extra_ko": true,
+            "no_output_repairs": true
+          },
+          "candidate_segments": [
+            0,
+            0,
+            1,
+            5
+          ],
+          "opponent_segments": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "candidate_max_gap": 20.689999999999998
+        }
+      ]
+    }
+  }
+}

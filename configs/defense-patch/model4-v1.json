@@ -1,0 +1,80 @@
+{
+  "experiment_id": "model4-defense-patch-v1",
+  "status": "design_frozen_implementation_pending",
+  "method": "bounded_stateless_feedback_ablation_no_learning",
+  "source": {
+    "repository": "https://github.com/xsm-math/HoloBoxing-RL",
+    "commit": "5bd5ec1a45bb7e29e75e654cd944b0f9cb540bd5",
+    "base_path": "models/model4/model4.onnx",
+    "base_sha256": "1c2756e3f2292f1d653d163028b4f98db4c001dcb2900f3b03c5c71042108780",
+    "opponent_path": "models/model4/model4.onnx",
+    "opponent_sha256": "1c2756e3f2292f1d653d163028b4f98db4c001dcb2900f3b03c5c71042108780"
+  },
+  "contract": {
+    "input": "obs", "input_shape": [1,1097], "output": "target_pose", "output_shape": [1,225],
+    "dtype": "float32", "pose_shape": [1,5,5,9],
+    "points": ["pelvis","left_wrist","right_wrist","left_ankle","right_ankle"],
+    "future_seconds": [0.02,0.04,0.06,0.08,0.10],
+    "external_memory": false, "internal_base_tensor_dependencies": false
+  },
+  "common": {
+    "epsilon": 0.000001,
+    "front_gate_cosine_off": 0.5,
+    "front_gate_cosine_full": 0.8660254,
+    "minimum_root_distance_m": 0.20,
+    "settling_seconds": [0.2,0.4],
+    "threat_centers_P_m": [[0.08,0,0.25],[0.04,0,0.45]],
+    "threat_radii_m": [0.18,0.14],
+    "threat_margin_m": 0.18,
+    "threat_transition_m": 0.15,
+    "attack_velocity_gate_m_s": [0.10,0.35],
+    "attack_extension_gate_m": [0.32,0.48],
+    "note": "All geometric gates are explicit unvalidated design hypotheses, not learned contact probabilities or certified collision envelopes."
+  },
+  "G1": {
+    "enabled_dofs": "one wrist position only; all orientations and pelvis/ankles unchanged",
+    "wrist_offset_norm_limit_m": 0.025,
+    "guard_anchor_body_x_m": 0.18,
+    "guard_anchor_body_abs_y_m": 0.16,
+    "guard_anchor_body_z_range_m": [0.20,0.45],
+    "arm_selection_deadband": 0.10,
+    "arm_selection_ramp": 0.15,
+    "threat_vertical_weight_epsilon": 0.000001
+  },
+  "D1": {
+    "enabled_dofs": "common horizontal translation of all five target points; no rotation or height offset",
+    "translation_norm_limit_m_at_100ms": 0.012,
+    "radial_away_weight": 0.8,
+    "lateral_away_weight": 0.6,
+    "lateral_softsign_width_m": 0.10,
+    "distance_gate_rise_m": [0.40,0.55],
+    "distance_gate_fall_m": [0.85,1.05],
+    "suppress_during_either_arm_attack": true
+  },
+  "variants": ["I0","G1","D1"],
+  "conditional_combination": "GD1 only if both single modules pass development retention and at least one reduces conceded score",
+  "training_updates": 0,
+  "evaluation": {
+    "duration_s": 60, "colors": ["red","blue"], "official_cuda": true,
+    "image": "horizonrobotics/holomotion@sha256:39015e221bdca855897ba77c5ddea28b76b91f538117cbc892ad9575aa3dcd51",
+    "development_new_matches": 8,
+    "optional_combination_new_matches": 2,
+    "regression_opponents": ["medium_combo","pressure_advance","head_hunter_limited","evasive_switch","evasive_range","low_attacker"],
+    "regression_new_matches_if_eligible": 12,
+    "reserved_new_matches_if_eligible": 8,
+    "maximum_new_matches": 30,
+    "expected_max_wall_minutes": [95,125],
+    "candidate_success_requires_win_both_sides_against_base": true,
+    "per_condition_own_HIT_must_not_decrease": true,
+    "per_condition_conceded_must_not_increase": true,
+    "require_actual_conceded_reduction_vs_base": true,
+    "no_extra_falls_or_KO_suffered": true,
+    "no_output_repairs": true,
+    "reserved_profiles": [
+      {"name":"oblique_plus20","root_xy_m":[[-1.0,-0.1],[1.0,0.1]],"both_yaw_offset_deg":20},
+      {"name":"oblique_minus20","root_xy_m":[[-0.8,0.15],[0.8,-0.15]],"both_yaw_offset_deg":-20}
+    ],
+    "reserved_opponent": "unpatched model4",
+    "seed_policy": "fixed deterministic starts; no invented seeds or independent repeated-sample claims"
+  }
+}
